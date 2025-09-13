@@ -1,0 +1,14 @@
+/home/kali/sonarqube-practice/App/bin/Debug/net8.0/App
+/home/kali/sonarqube-practice/App/bin/Debug/net8.0/App.deps.json
+/home/kali/sonarqube-practice/App/bin/Debug/net8.0/App.runtimeconfig.json
+/home/kali/sonarqube-practice/App/bin/Debug/net8.0/App.dll
+/home/kali/sonarqube-practice/App/bin/Debug/net8.0/App.pdb
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.GeneratedMSBuildEditorConfig.editorconfig
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.AssemblyInfoInputs.cache
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.AssemblyInfo.cs
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.csproj.CoreCompileInputs.cache
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.dll
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/refint/App.dll
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.pdb
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/App.genruntimeconfig.cache
+/home/kali/sonarqube-practice/App/obj/Debug/net8.0/ref/App.dll
